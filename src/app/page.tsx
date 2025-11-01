@@ -1,65 +1,72 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
+    <main className="min-h-screen bg-gradient-to-b from-black via-gray-900 to-black">
+      <div className="flex flex-col items-center justify-center py-24 px-8">
+        <div className="text-center max-w-4xl">
+          <h1 className="text-6xl md:text-8xl font-black tracking-wider text-white mb-8 leading-tight">
+            WE BUILD
+            <br />
+            <span className="bg-gradient-to-r from-gray-400 to-white bg-clip-text text-transparent">
+              YOUR DREAMS
+            </span>
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <p className="mt-8 text-xl md:text-2xl leading-relaxed text-gray-400 font-medium max-w-2xl mx-auto">
+            Residential construction specialists. From kitchen remodels to custom homes, we bring your family's vision to life.
           </p>
+          <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-6">
+            <a
+              href="/contact"
+              className="bg-gradient-to-r from-gray-600 to-gray-800 hover:from-gray-500 hover:to-gray-700 text-white font-black py-4 px-8 rounded-lg transition-all duration-300 transform hover:scale-105 text-lg tracking-wide shadow-2xl"
+            >
+              GET A QUOTE
+            </a>
+            <a 
+              href="/portfolio" 
+              className="text-gray-300 hover:text-white font-bold text-lg border-2 border-gray-600 hover:border-gray-400 py-4 px-8 rounded-lg transition-all duration-300 tracking-wide"
+            >
+              SEE OUR WORK →
+            </a>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </div>
+
+      {/* Features Section */}
+      <div className="py-20 px-8">
+        <div className="container mx-auto max-w-6xl">
+          <h2 className="text-4xl font-black text-center text-white mb-16 tracking-wider">
+            WHY CHOOSE TOTAL CONSTRUCTION
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="bg-gradient-to-b from-gray-800 to-gray-900 p-8 rounded-lg text-center shadow-2xl">
+              <div className="w-16 h-16 bg-gradient-to-r from-gray-400 to-white rounded-lg mx-auto mb-6 flex items-center justify-center">
+                <svg className="w-8 h-8 text-black" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M13 3L4 14h7v7l9-11h-7V3z"/>
+                </svg>
+              </div>
+              <h3 className="text-xl font-black text-white mb-4 tracking-wide">FAST DELIVERY</h3>
+              <p className="text-gray-400 font-medium">Projects completed on time, every time. Track progress in real-time.</p>
+            </div>
+            <div className="bg-gradient-to-b from-gray-800 to-gray-900 p-8 rounded-lg text-center shadow-2xl">
+              <div className="w-16 h-16 bg-gradient-to-r from-gray-400 to-white rounded-lg mx-auto mb-6 flex items-center justify-center">
+                <svg className="w-8 h-8 text-black" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M5 16L3 14l5.5-5.5L10 10l9-9 1 1-9 9 1.5 1.5L8 17l-3-1zm2.5-5.5L10 8l8-8 1 1-8 8-1.5-2.5z"/>
+                </svg>
+              </div>
+              <h3 className="text-xl font-black text-white mb-4 tracking-wide">PREMIUM QUALITY</h3>
+              <p className="text-gray-400 font-medium">Using only the finest materials and expert craftsmanship.</p>
+            </div>
+            <div className="bg-gradient-to-b from-gray-800 to-gray-900 p-8 rounded-lg text-center shadow-2xl">
+              <div className="w-16 h-16 bg-gradient-to-r from-gray-400 to-white rounded-lg mx-auto mb-6 flex items-center justify-center">
+                <svg className="w-8 h-8 text-black" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                </svg>
+              </div>
+              <h3 className="text-xl font-black text-white mb-4 tracking-wide">TRANSPARENCY</h3>
+              <p className="text-gray-400 font-medium">Real-time updates, clear pricing, and open communication.</p>
+            </div>
+          </div>
         </div>
-      </main>
-    </div>
+      </div>
+    </main>
   );
 }
